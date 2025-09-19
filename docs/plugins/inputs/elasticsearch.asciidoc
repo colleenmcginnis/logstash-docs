@@ -121,10 +121,10 @@ Examples include:
 
 The Elasticsearch input plugin provides the <<plugins-{type}s-{plugin}-tracking_field>> and <<plugins-{type}s-{plugin}-tracking_field_seed>> options.
 When <<plugins-{type}s-{plugin}-tracking_field>> is set, the plugin records the value of that field for the last document retrieved in a run into
-a file. 
+a file.
 (The file location defaults to <<plugins-{type}s-{plugin}-last_run_metadata_path>>.)
 
-You can then inject this value in the query using the placeholder `:last_value`. 
+You can then inject this value in the query using the placeholder `:last_value`.
 The value will be injected into the query before execution, and then updated after the query completes if new data was found.
 
 This feature works best when:
@@ -476,7 +476,7 @@ Example
 [source, ruby]
     input {
       elasticsearch {
-        hosts => "es.production.mysite.org"
+        hosts => "es.production.example.org"
         index => "mydata-2018.09.*"
         query => '{ "query": { "query_string": { "query": "*" } } }'
         size => 500
